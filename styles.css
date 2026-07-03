@@ -176,6 +176,47 @@ img { display: block; max-width: 100%; }
 .price-label { text-transform: uppercase; letter-spacing: 2px; font-size: .76rem; color: var(--ink-soft); }
 .price-blank { color: var(--gold-deep); letter-spacing: 1px; font-weight: 400; }
 
+/* ===== 3 PASOS ===== */
+.steps-wrap { margin-top: 5rem; text-align: center; }
+.steps-title { font-family: var(--serif); font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 500; margin-bottom: 2.5rem; }
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.step {
+  background: var(--white); border: 1px solid var(--sand); border-radius: var(--radius);
+  padding: 2.4rem 1.8rem 2rem; text-align: center; position: relative; transition: transform .4s ease, box-shadow .4s ease;
+}
+.step:hover { transform: translateY(-6px); box-shadow: var(--shadow-soft); }
+.step-num {
+  font-family: var(--serif); font-size: 2.6rem; font-weight: 600;
+  background: var(--gold-grad); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; display: block; margin-bottom: .5rem;
+}
+.step h4 { font-family: var(--serif); font-size: 1.6rem; font-weight: 500; margin-bottom: .5rem; }
+.step p { font-size: .92rem; color: var(--ink-soft); }
+
+/* ===== BOOSTERS DE CELEBRIDADES ===== */
+.boosters { padding: 6.5rem 0; background: var(--ink); color: var(--ivory); position: relative; overflow: hidden; }
+.boosters::before {
+  content: ''; position: absolute; top: -30%; right: -10%; width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(185,141,79,.25), transparent 70%); pointer-events: none;
+}
+.boosters .section-head h2 { color: var(--ivory); font-size: clamp(2.2rem, 4.5vw, 3.2rem); }
+.section-sub--light { color: rgba(251,248,242,.72); }
+.ornament--light { color: var(--gold-light); }
+.ornament--light::before, .ornament--light::after { background: linear-gradient(90deg, transparent, var(--gold-light)); }
+.boosters-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; position: relative; }
+.booster {
+  border: 1px solid rgba(231,207,156,.25); border-radius: var(--radius);
+  padding: 2.4rem 2rem; background: rgba(255,255,255,.03); backdrop-filter: blur(4px);
+  transition: transform .4s ease, border-color .4s ease;
+}
+.booster:hover { transform: translateY(-8px); border-color: var(--gold-light); }
+.booster-star { display: inline-block; font-size: .72rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1rem; }
+.booster h3 { font-size: 1.9rem; color: var(--ivory); margin-bottom: .6rem; }
+.booster h3 sup { font-size: .35em; color: var(--gold-light); }
+.booster p { font-size: .95rem; color: rgba(251,248,242,.8); }
+.booster p strong { color: var(--gold-light); font-weight: 500; }
+.boosters-note { text-align: center; font-size: .82rem; color: rgba(251,248,242,.5); margin-top: 2.5rem; font-style: italic; }
+
 /* ===== SERVICIOS ===== */
 .services { padding: 6.5rem 0; }
 .services--alt { background: var(--ivory-2); }
@@ -265,6 +306,8 @@ img { display: block; max-width: 100%; }
   .testimonials-grid { grid-template-columns: 1fr; }
   .contact-inner, .star-inner { grid-template-columns: 1fr; }
   .star-media { max-width: 540px; margin: 0 auto; }
+  .steps-grid { grid-template-columns: 1fr; }
+  .boosters-grid { grid-template-columns: 1fr; }
   .star-media::after { inset: 12px -12px -12px 12px; }
 }
 
