@@ -1,70 +1,102 @@
-/* ===========================================================
-   Lumière Cosmiatría — Interactividad
-   =========================================================== */
-
-// ---- Año dinámico en el footer ----
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// ---- Navbar: cambia de estilo al hacer scroll ----
+/* Centro Mirë — navegación y animación accesible */
 const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 60);
-});
-
-// ---- Menú móvil ----
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
+const year = document.getElementById('year');
 
-navToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  navToggle.classList.toggle('active');
-});
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
 
-// Cierra el menú al hacer clic en un enlace
-navLinks.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    navToggle.classList.remove('active');
+const updateNavbar = () => {
+  if (navbar && !document.body.classList.contains('legal-body')) {
+    navbar.classList.toggle('scrolled', window.scrollY > 24);
+  }
+};
+
+updateNavbar();
+window.addEventListener('scroll', updateNavbar, { passive: true });
+
+const closeMenu = (restoreFocus = false) => {
+  if (!navToggle || !navLinks) return;
+  const wasOpen = navToggle.getAttribute('aria-expanded') === 'true';
+  navLinks.classList.remove('open');
+  navToggle.classList.remove('active');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.setAttribute('aria-label', 'Abrir menú');
+  document.body.classList.remove('nav-open');
+  if (restoreFocus && wasOpen) navToggle.focus();
+};
+
+const openMenu = () => {
+  if (!navToggle || !navLinks) return;
+  navLinks.classList.add('open');
+  navToggle.classList.add('active');
+  navToggle.setAttribute('aria-expanded', 'true');
+  navToggle.setAttribute('aria-label', 'Cerrar menú');
+  document.body.classList.add('nav-open');
+  const firstLink = navLinks.querySelector('a[href]');
+  if (firstLink) requestAnimationFrame(() => firstLink.focus());
+};
+
+if (navToggle && navLinks) {
+  navToggle.addEventListener('click', () => {
+    const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+    isOpen ? closeMenu(true) : openMenu();
   });
-});
 
-// ---- Animación reveal al hacer scroll ----
-const revealEls = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
+  navLinks.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => closeMenu());
+  });
+
+  document.addEventListener('keydown', (event) => {
+    const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+    if (!isOpen) return;
+
+    if (event.key === 'Escape') {
+      closeMenu(true);
+      return;
+    }
+
+    if (event.key === 'Tab') {
+      const focusableLinks = [...navLinks.querySelectorAll('a[href]')];
+      const firstLink = focusableLinks[0];
+      const lastLink = focusableLinks[focusableLinks.length - 1];
+      if (event.shiftKey && document.activeElement === firstLink) {
+        event.preventDefault();
+        lastLink.focus();
+      } else if (!event.shiftKey && document.activeElement === lastLink) {
+        event.preventDefault();
+        firstLink.focus();
       }
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+    if (isOpen && !navLinks.contains(event.target) && !navToggle.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 820) closeMenu();
+  });
+}
+
+const revealElements = document.querySelectorAll('.reveal');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+  revealElements.forEach((element) => element.classList.add('visible'));
+} else {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
     });
-  },
-  { threshold: 0.15 }
-);
-revealEls.forEach((el) => observer.observe(el));
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
 
-// ---- Formulario de contacto ----
-// NOTA: cuando tengas tu número de WhatsApp, descomenta el bloque de WhatsApp
-// y coloca tu número (código de país + número, sin + ni espacios).
-// const WHATSAPP_NUMBER = '52XXXXXXXXXX';
-
-const form = document.getElementById('contactForm');
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-
-  const name = document.getElementById('name').value.trim();
-  const service = document.getElementById('service').value;
-  const message = document.getElementById('message').value.trim();
-
-  // --- Opción WhatsApp (actívala cuando tengas número) ---
-  // const text =
-  //   `¡Hola Mirë! Quiero reservar una cita 💆‍♀️%0A%0A` +
-  //   `*Nombre:* ${name}%0A` +
-  //   `*Servicio:* ${service}%0A` +
-  //   (message ? `*Mensaje:* ${message}` : '');
-  // window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
-
-  // --- Mensaje temporal mientras no hay canal de contacto ---
-  alert(`¡Gracias, ${name || 'bienvenida'}! 💕\nTu solicitud para "${service}" fue registrada.\n\n(Este formulario se conectará a WhatsApp o correo cuando agregues tus datos de contacto.)`);
-  form.reset();
-});
+  revealElements.forEach((element) => revealObserver.observe(element));
+}

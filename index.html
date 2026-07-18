@@ -3,434 +3,274 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mirë · Centro de Belleza Integral</title>
-  <meta name="description" content="Mirë, Centro de Belleza Integral. Tratamientos faciales y corporales con la más alta tecnología. HydraFacial, radiofrecuencia, cavitación, depilación láser y más." />
-
+  <title>Mirë · Belleza consciente en Ciudad de México</title>
+  <meta name="description" content="Centro Mirë de Belleza Integral y Diseño. Experiencias faciales y corporales no invasivas, personalizadas y con valoración previa en Miguel Hidalgo, CDMX." />
+  <meta name="theme-color" content="#f4efe7" />
   <link rel="icon" href="assets/img/favicon.png" type="image/png" />
-
-  <!-- Tipografías de lujo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <!-- ===== NAVBAR ===== -->
+  <div class="top-note">
+    <div class="container top-note__inner">
+      <span>Cuidado estético no invasivo</span>
+      <span class="top-note__dot" aria-hidden="true"></span>
+      <span>Miguel Hidalgo, CDMX</span>
+    </div>
+  </div>
+
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#inicio" class="logo" aria-label="Mirë inicio">
-        <img src="assets/img/mire_logo_white.png" alt="Mirë · Centro de Belleza Integral" class="logo-img logo-img--light" />
-        <img src="assets/img/mire_logo.png" alt="Mirë · Centro de Belleza Integral" class="logo-img logo-img--dark" />
+      <a href="#inicio" class="brand" aria-label="Mirë, ir al inicio">
+        <img src="assets/img/mire_logo.png" alt="Mirë · Centro de Belleza Integral" />
       </a>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#inicio">Inicio</a>
-        <a href="#hydrafacial">HydraFacial</a>
-        <a href="#faciales">Faciales</a>
-        <a href="#corporales">Corporales</a>
-        <a href="#testimonios">Testimonios</a>
-        <a href="#contacto" class="nav-cta">Reservar cita</a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#esencia">Nuestra esencia</a>
+        <a href="#servicios">Experiencias</a>
+        <a href="#metodo">Cómo te cuidamos</a>
+        <a href="#contacto">Visítanos</a>
+        <a class="nav-cta" href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener noreferrer">Reservar</a>
       </nav>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="inicio">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <p class="hero-eyebrow reveal">Centro de Belleza Integral · Mirë</p>
-      <h1 class="hero-title reveal">Siente la mejor<br><em>piel de tu vida</em></h1>
-      <p class="hero-subtitle reveal">
-        Donde la ciencia de la belleza se encuentra con el arte del cuidado. Tratamientos
-        de alta gama, tecnología de vanguardia y manos expertas para revelar tu versión
-        más luminosa. Tú mereces lo mejor, y aquí lo encuentras.
-      </p>
-      <div class="hero-actions reveal">
-        <a href="#contacto" class="btn btn-primary">Reserva tu experiencia</a>
-        <a href="#hydrafacial" class="btn btn-ghost">Descubre HydraFacial®</a>
-      </div>
-      <div class="hero-badges reveal">
-        <div><strong>30+</strong><span>Servicios</span></div>
-        <div class="hb-divider"></div>
-        <div><strong>10+</strong><span>Profesionales</span></div>
-        <div class="hb-divider"></div>
-        <div><strong>Alta</strong><span>Tecnología</span></div>
-      </div>
-    </div>
-    <a href="#valores" class="hero-scroll" aria-label="Desplazar">↓</a>
-  </section>
-
-  <!-- ===== FRANJA DE VALORES ===== -->
-  <section class="values" id="valores">
-    <div class="container">
-      <div class="values-grid">
-        <div class="value reveal">
-          <div class="value-icon">✦</div>
-          <h3>Manos expertas</h3>
-          <p>Especialistas certificados que tratan tu piel como una obra de arte.</p>
-        </div>
-        <div class="value reveal">
-          <div class="value-icon">✿</div>
-          <h3>Marcas de élite</h3>
-          <p>Trabajamos solo con las firmas dermocosméticas más prestigiosas del mundo.</p>
-        </div>
-        <div class="value reveal">
-          <div class="value-icon">❋</div>
-          <h3>Tecnología de vanguardia</h3>
-          <p>Aparatología de última generación para resultados que se ven y se sienten.</p>
-        </div>
-        <div class="value reveal">
-          <div class="value-icon">♥</div>
-          <h3>Resultados reales</h3>
-          <p>Protocolos personalizados, seguros y diseñados exclusivamente para ti.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== HYDRAFACIAL (SERVICIO ESTRELLA) ===== -->
-  <section class="star" id="hydrafacial">
-    <div class="container star-inner">
-      <div class="star-media reveal">
-        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=85" alt="Tratamiento HydraFacial en Mirë" />
-        <span class="star-tag">★ El facial #1 del mundo</span>
-      </div>
-      <div class="star-content reveal">
-        <p class="eyebrow">El secreto de las celebridades</p>
-        <h2 class="gold-text">HydraFacial<sup>®</sup></h2>
-        <p class="star-lead">
-          El tratamiento facial más deseado del planeta, amado por estrellas de Hollywood y
-          alfombras rojas. En una sola sesión limpia, extrae e hidrata en profundidad para
-          revelar una piel visiblemente radiante, firme y jugosa. <strong>Sin dolor, sin
-          agujas y sin tiempo de recuperación.</strong> Sales lista para brillar.
-        </p>
-        <ul class="star-list">
-          <li>Glow instantáneo desde la primera sesión</li>
-          <li>Hidratación profunda que se ve y se siente</li>
-          <li>Extracción de impurezas totalmente indolora</li>
-          <li>Personalizable con boosters de firmas de lujo</li>
-        </ul>
-        <div class="price-row">
-          <span class="price-label">Inversión</span>
-          <span class="price-blank">$__________</span>
-        </div>
-        <a href="#contacto" class="btn btn-primary">Quiero mi HydraFacial®</a>
-      </div>
-    </div>
-
-    <!-- 3 PASOS -->
-    <div class="container steps-wrap reveal">
-      <p class="steps-title">Tan fácil como <span class="gold-text">1 · 2 · 3</span></p>
-      <div class="steps-grid">
-        <div class="step">
-          <span class="step-num">01</span>
-          <h4>Limpia</h4>
-          <p>Limpieza y exfoliación profunda con un peeling suave que revela una piel libre de células muertas.</p>
-        </div>
-        <div class="step">
-          <span class="step-num">02</span>
-          <h4>Extrae</h4>
-          <p>Eliminamos las impurezas de tus poros con una succión suave e indolora. Adiós puntos negros.</p>
-        </div>
-        <div class="step">
-          <span class="step-num">03</span>
-          <h4>Hidrata</h4>
-          <p>Nutrimos tu piel con activos hidratantes intensos y personalizados para un acabado luminoso.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== BOOSTERS DE CELEBRIDADES ===== -->
-  <section class="boosters">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--light">Lleva tu piel al siguiente nivel</p>
-        <h2>Boosters que aman las celebridades</h2>
-        <div class="ornament ornament--light">✦</div>
-        <p class="section-sub section-sub--light">
-          Potencia tu HydraFacial® con boosters concentrados creados junto a las firmas más
-          exclusivas del mundo del skincare. Un plus de lujo para resultados extraordinarios.
-        </p>
-      </div>
-      <div class="boosters-grid">
-        <article class="booster reveal">
-          <span class="booster-star">★ Edición Celebridad</span>
-          <h3>JLO Beauty<sup>®</sup></h3>
-          <p>El booster en colaboración con Jennifer Lopez que <strong>tensa, ilumina e hidrata</strong> para ese glow de alfombra roja.</p>
-        </article>
-        <article class="booster reveal">
-          <span class="booster-star">★ Respaldado por la ciencia</span>
-          <h3>Murad<sup>®</sup> Clarifying</h3>
-          <p>Fórmula clínica contra los brotes e imperfecciones. Piel más limpia, uniforme y saludable.</p>
-        </article>
-        <article class="booster reveal">
-          <span class="booster-star">★ Antiedad avanzado</span>
-          <h3>HydraFillic + Pep9</h3>
-          <p>Menos arrugas, piel más firme y brillo instantáneo. Rejuvenecimiento visible en cada gota.</p>
-        </article>
-      </div>
-      <p class="boosters-note reveal">Disponibilidad de boosters según temporada. Pregunta por las opciones activas al reservar.</p>
-    </div>
-  </section>
-
-  <!-- ===== TRATAMIENTOS FACIALES ===== -->
-  <section class="services" id="faciales">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Rostro</p>
-        <h2>Rituales faciales</h2>
-        <div class="ornament">✦</div>
-        <p class="section-sub">Experiencias diseñadas para revelar la luz natural de tu piel. Cada rostro es único; tu tratamiento también.</p>
-      </div>
-
-      <div class="services-grid">
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('assets/img/facial.jpg')"></div>
-          <div class="service-body">
-            <h3>Faciales personalizados</h3>
-            <p>Tratamiento facial diseñado según el caso y las necesidades de tu piel.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-orbit hero-orbit--one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit--two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Belleza integral · atención personalizada</p>
+          <h1 id="hero-title" class="reveal">Tu piel.<br /><em>Tu pausa.</em><br />Tu mejor versión.</h1>
+          <p class="hero-lead reveal">Creamos experiencias estéticas superficiales y no invasivas que comienzan por escucharte. Sin promesas imposibles: cuidado informado, protocolos personalizados y una atención que se siente desde el primer momento.</p>
+          <div class="hero-actions reveal">
+            <a class="button button--dark" href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener noreferrer">Agenda por Instagram <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#servicios">Conoce las experiencias <span aria-hidden="true">↓</span></a>
           </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <span class="card-badge">★ Estrella</span>
-            <h3>HydraFacial<sup>®</sup></h3>
-            <p>Limpieza, exfoliación, extracción e hidratación profunda en una sola sesión.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
+          <div class="hero-trust reveal" aria-label="Principios de atención">
+            <span>Valoración previa</span>
+            <span>No invasivo</span>
+            <span>Atención individual</span>
           </div>
-        </article>
+        </div>
 
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <h3>Láser Biolight facial</h3>
-            <p>Fotobiomodulación que estimula y revitaliza la piel de forma no invasiva.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap">
+            <img src="assets/img/corporal.jpg" alt="Experiencia manual de bienestar y cuidado en Centro Mirë" />
           </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== TRATAMIENTOS CORPORALES & APARATOLOGÍA ===== -->
-  <section class="services services--alt" id="corporales">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Cuerpo & Aparatología</p>
-        <h2>Tratamientos corporales</h2>
-        <div class="ornament">✦</div>
-        <p class="section-sub">Tecnología de última generación para esculpir, reafirmar y consentir tu cuerpo. Siéntete increíble en tu propia piel.</p>
-      </div>
-
-      <div class="services-grid">
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('assets/img/corporal.jpg')"></div>
-          <div class="service-body">
-            <h3>Eliminación de celulitis</h3>
-            <p>Tratamiento por aparatología no invasiva para mejorar la piel de naranja.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
+          <div class="hero-seal" aria-label="Centro de Belleza Integral">
+            <span>Mirë</span>
+            <small>Belleza consciente</small>
           </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <h3>Adiposidades localizadas</h3>
-            <p>Reducción de grasa localizada con cavitación y radiofrecuencia.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1620733723572-11c53f73a416?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <h3>Radiofrecuencia</h3>
-            <p>Reafirma y tensa la piel estimulando la producción natural de colágeno.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <h3>Cavitación ultrasónica</h3>
-            <p>Rompe los depósitos de grasa de forma no invasiva para moldear tu figura.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=85')"></div>
-          <div class="service-body">
-            <h3>Ultrasonido</h3>
-            <p>Tratamiento no invasivo que favorece la firmeza y la textura de la piel.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('assets/img/depilacion.jpg')"></div>
-          <div class="service-body">
-            <h3>Depilación láser</h3>
-            <p>Elimina el vello de forma progresiva, segura y duradera.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-img" style="background-image:url('assets/img/estetica.jpg')"></div>
-          <div class="service-body">
-            <h3>Dermatic</h3>
-            <p>Aparatología no invasiva para el cuidado y mejora integral de la piel.</p>
-            <div class="service-foot">
-              <span class="price price-blank">$_______</span>
-              <a href="#contacto" class="service-link">Reservar →</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== TESTIMONIOS ===== -->
-  <section class="testimonials" id="testimonios">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Lo que dicen nuestras clientas</p>
-        <h2>Experiencias Mirë</h2>
-        <div class="ornament">✦</div>
-      </div>
-      <div class="testimonials-grid">
-        <blockquote class="testimonial reveal">
-          <div class="quote-mark">”</div>
-          <div class="stars">★★★★★</div>
-          <p>Me encantó mucho su trabajo. Se notó el cambio, me ayudó mucho físicamente y recuperé mi autoestima. En todo momento fueron muy amables y profesionales.</p>
-          <footer>— Clienta Mirë</footer>
-        </blockquote>
-        <blockquote class="testimonial reveal">
-          <div class="quote-mark">”</div>
-          <div class="stars">★★★★★</div>
-          <p>Los felicito por su profesionalismo. Son un equipo que inspira seguridad, en quienes se puede confiar, y dan un trato excelente.</p>
-          <footer>— Michel Valenzuela</footer>
-        </blockquote>
-        <blockquote class="testimonial reveal">
-          <div class="quote-mark">”</div>
-          <div class="stars">★★★★★</div>
-          <p>Siempre que voy recibo buena atención. Me explican qué procedimiento me ayudaría y sus beneficios. Termino contenta con los resultados.</p>
-          <footer>— Claudia Uribe</footer>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CTA / CONTACTO ===== -->
-  <section class="contact" id="contacto">
-    <div class="container contact-inner">
-      <div class="contact-info reveal">
-        <p class="eyebrow eyebrow--light">Tu momento es ahora</p>
-        <h2>Date el lujo que mereces</h2>
-        <p>Miles de clientas ya viven la experiencia Mirë. Reserva hoy y descubre por qué somos su centro de belleza de confianza. Déjanos tus datos y te contactaremos enseguida.</p>
-        <div class="socials">
-          <a href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener">Instagram</a>
+          <p class="hero-caption"><span>01</span> Un espacio para volver a ti</p>
         </div>
       </div>
+    </section>
 
-      <form class="contact-form reveal" id="contactForm">
-        <div class="field">
-          <label for="name">Nombre</label>
-          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+    <section class="manifesto" id="esencia" aria-labelledby="essence-title">
+      <div class="container manifesto-grid">
+        <div class="manifesto-label reveal">
+          <span class="index-number">01</span>
+          <p class="eyebrow">Nuestra esencia</p>
         </div>
-        <div class="field">
-          <label for="service">Servicio de interés</label>
-          <select id="service" name="service">
-            <option>HydraFacial</option>
-            <option>Faciales personalizados</option>
-            <option>Láser Biolight facial</option>
-            <option>Eliminación de celulitis</option>
-            <option>Adiposidades localizadas</option>
-            <option>Radiofrecuencia</option>
-            <option>Cavitación ultrasónica</option>
-            <option>Ultrasonido</option>
-            <option>Depilación láser</option>
-            <option>Dermatic</option>
-            <option>No estoy segura</option>
-          </select>
+        <div class="manifesto-copy reveal">
+          <h2 id="essence-title">La belleza que cuidamos no busca cambiarte. Busca <em>reconectarte contigo.</em></h2>
+          <div class="manifesto-detail">
+            <p>En Mirë entendemos el cuidado como un ritual consciente. Observamos las necesidades visibles de tu piel, escuchamos tus objetivos y proponemos una experiencia estética adecuada para ti.</p>
+            <p>Trabajamos desde la honestidad: los resultados pueden variar y cada servicio se confirma después de una valoración y revisión de contraindicaciones.</p>
+          </div>
         </div>
-        <div class="field">
-          <label for="message">Mensaje</label>
-          <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué necesitas..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
-        <p class="form-note">* Habilitaremos el envío por WhatsApp cuando agregues tu número.</p>
-      </form>
-    </div>
-  </section>
-
-  <!-- ===== MARCAS ===== -->
-  <section class="brands">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Solo los mejores productos</p>
-        <h2>Marcas que manejamos</h2>
       </div>
-      <div class="brands-row reveal">
-        <div class="brand-slot">Tu marca 1</div>
-        <div class="brand-slot">Tu marca 2</div>
-        <div class="brand-slot">Tu marca 3</div>
-        <div class="brand-slot">Tu marca 4</div>
-        <div class="brand-slot">Tu marca 5</div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== FOOTER ===== -->
+    <section class="safety" aria-labelledby="safety-title">
+      <div class="container safety-grid">
+        <div class="safety-mark reveal" aria-hidden="true">M</div>
+        <div class="safety-content reveal">
+          <p class="eyebrow eyebrow--light">Un límite que también cuida</p>
+          <h2 id="safety-title">Belleza sin procedimientos invasivos.</h2>
+          <p>La oferta publicada de Mirë se limita a experiencias estéticas superficiales y no invasivas. No anunciamos ni realizamos inyectables, cirugía, técnicas que perforen la piel ni procedimientos que correspondan a atención médica.</p>
+          <ul class="safety-list" aria-label="Compromisos de seguridad">
+            <li><span>01</span> Valoración estética antes de iniciar</li>
+            <li><span>02</span> Revisión de alergias y contraindicaciones</li>
+            <li><span>03</span> Consentimiento para datos e imágenes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="experiences" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="index-number">02</span>
+            <p class="eyebrow">Experiencias Mirë</p>
+          </div>
+          <h2 id="services-title">Menos ruido.<br /><em>Más cuidado.</em></h2>
+          <p>Una selección esencial de servicios no invasivos. La experiencia final se personaliza tras conocer tu piel, tus antecedentes y lo que buscas.</p>
+        </div>
+
+        <div class="service-editorial">
+          <article class="service-feature reveal">
+            <div class="service-feature__image">
+              <img src="assets/img/facial.jpg" alt="Cuidado facial superficial en Mirë" />
+              <span class="service-tag">Experiencia insignia</span>
+            </div>
+            <div class="service-feature__content">
+              <span class="service-number">01</span>
+              <p class="eyebrow">Limpia · extrae · hidrata</p>
+              <h3>HydraFacial<sup>®</sup></h3>
+              <p>Experiencia facial con limpieza, exfoliación superficial, extracción por succión e hidratación. Se realiza sin agujas y se adapta a las condiciones observables de tu piel.</p>
+              <div class="service-meta">
+                <span>Sin agujas</span>
+                <span>Personalizable</span>
+                <span>Valoración previa</span>
+              </div>
+              <a class="arrow-link" href="#contacto">Consultar disponibilidad <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <div class="service-pair">
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-number">02</span>
+                <span class="service-icon" aria-hidden="true">✦</span>
+              </div>
+              <p class="eyebrow">Rostro</p>
+              <h3>Facial personalizado</h3>
+              <p>Protocolo cosmético superficial enfocado en limpieza, confort e hidratación, seleccionado después de observar y escuchar las necesidades de tu piel.</p>
+              <ul>
+                <li>Enfoque individual</li>
+                <li>Productos según valoración</li>
+                <li>Sin técnicas que perforen la piel</li>
+              </ul>
+              <a class="arrow-link" href="#contacto">Quiero saber más <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="service-card service-card--image service-card--consult reveal">
+              <div class="service-card__art" aria-hidden="true">
+                <span>M</span>
+                <small>Primero escuchamos</small>
+              </div>
+              <div class="service-card__content">
+                <div class="service-card__top">
+                  <span class="service-number">03</span>
+                  <span class="service-icon" aria-hidden="true">◌</span>
+                </div>
+                <p class="eyebrow">Antes de comenzar</p>
+                <h3>Valoración estética inicial</h3>
+                <p>Una conversación y revisión visual no diagnóstica para conocer tus objetivos, antecedentes relevantes y posibles contraindicaciones antes de recomendar una experiencia.</p>
+                <a class="arrow-link" href="#contacto">Agendar conversación <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="services-note reveal"><strong>Importante:</strong> la disponibilidad y pertinencia de cada servicio se determina en valoración. Los servicios estéticos no diagnostican, tratan ni curan padecimientos.</p>
+      </div>
+    </section>
+
+    <section class="method" id="metodo" aria-labelledby="method-title">
+      <div class="container method-grid">
+        <div class="method-intro reveal">
+          <span class="index-number">03</span>
+          <p class="eyebrow">Cómo te cuidamos</p>
+          <h2 id="method-title">Una experiencia que empieza <em>antes del tratamiento.</em></h2>
+          <p>El mejor protocolo no es el más intenso; es el más adecuado para ti.</p>
+        </div>
+        <ol class="method-list">
+          <li class="reveal">
+            <span>01</span>
+            <div><h3>Te escuchamos</h3><p>Conocemos tus objetivos, antecedentes relevantes, alergias y preferencias.</p></div>
+          </li>
+          <li class="reveal">
+            <span>02</span>
+            <div><h3>Valoramos</h3><p>Revisamos condiciones visibles y posibles contraindicaciones antes de recomendar.</p></div>
+          </li>
+          <li class="reveal">
+            <span>03</span>
+            <div><h3>Personalizamos</h3><p>Seleccionamos una experiencia y te explicamos con claridad qué puedes esperar.</p></div>
+          </li>
+          <li class="reveal">
+            <span>04</span>
+            <div><h3>Acompañamos</h3><p>Compartimos cuidados posteriores y damos seguimiento a tu experiencia.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Filosofía Mirë">
+      <div class="container quote-wrap reveal">
+        <span aria-hidden="true">“</span>
+        <blockquote>Tu piel no necesita promesas.<br />Necesita <em>atención.</em></blockquote>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="index-number">04</span>
+          <p class="eyebrow">Tu momento Mirë</p>
+          <h2 id="contact-title">Hablemos de lo que tu piel necesita.</h2>
+          <p>Escríbenos por Instagram para conocer disponibilidad y resolver tus dudas antes de agendar.</p>
+          <a class="button button--light" href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener noreferrer">@centro.mire <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="contact-card reveal">
+          <div class="contact-card__item">
+            <p class="eyebrow">Visítanos</p>
+            <address>Av. del Conscripto 13<br />Col. Manuel Ávila Camacho<br />C.P. 11610, Miguel Hidalgo<br />Ciudad de México</address>
+            <a class="contact-email" href="mailto:mirecbi@gmail.com">mirecbi@gmail.com</a>
+          </div>
+          <div class="contact-card__item">
+            <p class="eyebrow">Antes de tu cita</p>
+            <p>No envíes por Instagram datos de salud, documentos ni imágenes de zonas a tratar. Si son necesarios para tu seguridad, los solicitaremos de manera presencial y con el consentimiento correspondiente.</p>
+          </div>
+          <a class="privacy-callout" href="privacidad.html">
+            <span>Consulta cómo protegemos tus datos</span>
+            <strong>Aviso de privacidad <span aria-hidden="true">→</span></strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer">
-    <div class="container footer-inner">
-      <img src="assets/img/mire_logo_white.png" alt="Mirë" class="footer-logo" />
-      <p class="footer-tagline">Te gustará lucir increíble cada día.</p>
-      <div class="footer-socials">
-        <a href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener">Instagram</a>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/img/mire_logo_white.png" alt="Mirë" />
+        <p>Centro de Belleza Integral y Diseño</p>
       </div>
-      <p class="footer-copy">© <span id="year"></span> Mirë · Centro de Belleza Integral. Todos los derechos reservados.</p>
+      <div class="footer-nav">
+        <p class="footer-title">Explora</p>
+        <a href="#esencia">Nuestra esencia</a>
+        <a href="#servicios">Experiencias</a>
+        <a href="#metodo">Cómo te cuidamos</a>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-title">Conecta</p>
+        <a href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="#contacto">Ubicación</a>
+        <a href="privacidad.html">Aviso de privacidad</a>
+      </div>
+      <p class="footer-statement">Cuidarte también es<br /><em>decirte la verdad.</em></p>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Centro Mirë. Todos los derechos reservados.</p>
+      <p>Servicios estéticos no invasivos.</p>
     </div>
   </footer>
+
+  <a class="floating-contact" href="https://www.instagram.com/centro.mire/" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Centro Mirë por Instagram">
+    <span>IG</span>
+  </a>
 
   <script src="script.js"></script>
 </body>
